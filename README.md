@@ -46,7 +46,7 @@ O funcionamento do projeto acontece por meio de quatro etapas principais:
 
 O projeto envolve diferentes conceitos relacionados à Engenharia, especialmente:
 1. **Transferência de calor:** relacionada às variações de temperatura no ambiente.
-2. *Sensoriamento eletrônico:** utilização de sensores para identificar e converter fenômenos físicos em sinais elétricos.
+2. **Sensoriamento eletrônico:** utilização de sensores para identificar e converter fenômenos físicos em sinais elétricos.
 3. **Automação e controle:** processamento das informações e execução de ações automáticas.
 4. **Segurança industrial:** aplicação de sistemas de monitoramento para prevenção e identificação de situações de risco.
 
