@@ -78,9 +78,9 @@ A ideia apresentada no protótipo pode ser aplicada em diferentes ambientes que 
 
 ---
 ### Imagens do Projeto
-![Grupo](<>)
-![Circuito](<>)
-![Circuito](<>)
-![Circuito](<>)
+![Grupo](<Imagens Projeto Prevenção de Incendios/WhatsApp Image 2026-12-24 at 12.51.33.jpeg>)
+![Circuito](<Imagens Projeto Prevenção de Incendios/WhatsApp Image 2026-12-24 at 12.51.34 (1).jpeg>)
+![Protótipo de Madeira](<Imagens Projeto Prevenção de Incendios/WhatsApp Image 2026-12-24 at 12.51.34.jpeg>)
+![Circuito e Protótipo](<Imagens Projeto Prevenção de Incendios/WhatsApp Image 2026-12-24 at 12.51.33 (1).jpeg>)
 
 **Projeto acadêmico desenvolvido com Arduino, integrando hardware, software, sensoriamento e automação para demonstrar uma solução de monitoramento e prevenção de incêndios.**
